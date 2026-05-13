@@ -1,0 +1,13 @@
+{
+	"extends": "@sindresorhus/tsconfig",
+	"compilerOptions": {
+		"outDir": "build",
+		"lib": ["ES2023"],
+		"jsx": "react-jsx",
+		"sourceMap": true,
+		"isolatedModules": true,
+		"moduleResolution": "nodenext",
+		"module": "nodenext"
+	},
+	"include": ["src"]
+}
