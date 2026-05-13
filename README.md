@@ -70,6 +70,13 @@ Output:
 Whatever `beautiful-mermaid` supports — currently Flowchart, State, Sequence, Class, ER, and XY charts.
 See the [beautiful-mermaid docs](https://github.com/lukilabs/beautiful-mermaid) for the authoritative list.
 
+## Known upstream issues
+
+These limitations come from [`beautiful-mermaid`](https://github.com/lukilabs/beautiful-mermaid), not from `ink-mermaid`. The corresponding tests in this repo are marked with `test.failing()` so they automatically flip green once the upstream library fixes them.
+
+- **`--o` and `--x` edge styles drop the target node** (as of `beautiful-mermaid@1.1.3`). Example: `graph LR; A --o B` renders only `A`. Tracked at [lukilabs/beautiful-mermaid#109](https://github.com/lukilabs/beautiful-mermaid/issues/109).
+- **Diagram types not supported by `beautiful-mermaid` produce a parse error**, which `<Mermaid>` surfaces via `fallback` / `onError`. Currently affected: `pie`, `gantt`, `journey`, `mindmap`.
+
 ## License notice
 
 This package is MIT.
