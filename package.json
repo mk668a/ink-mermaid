@@ -1,6 +1,6 @@
 {
 	"name": "ink-mermaid",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Render Mermaid diagrams as ASCII/Unicode in Ink-based terminal UIs.",
 	"license": "MIT",
 	"repository": "mk668a/ink-mermaid",
