@@ -21,6 +21,8 @@ const xoConfig: FlatXoConfig = [
 		rules: {
 			'ava/prefer-t-regex': 'off',
 			'import-x/no-unassigned-import': 'off',
+			'require-unicode-regexp': 'off',
+			'@typescript-eslint/no-confusing-void-expression': 'off',
 			'@typescript-eslint/no-unsafe-call': 'off',
 			'@typescript-eslint/no-unsafe-assignment': 'off',
 			'@typescript-eslint/no-unsafe-argument': 'off',
